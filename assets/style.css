@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* ── Reset Streamlit chrome ── */
+#MainMenu, footer, header { visibility: hidden; height: 0; }
+
+/* ── Base — nền trắng, chữ đen tương phản ── */
+html, body, .stApp {
+    background: #ffffff !important;
+    font-family: 'Inter', sans-serif !important;
+    color: #111827 !important;
+}
+
+.main .block-container {
+    padding: 2.5rem 2rem 3rem !important;
+    max-width: 860px !important;
+}
+
+/* ── Sidebar — xanh lá nhạt chỉ ở sidebar ── */
+[data-testid="stSidebar"] {
+    background: #f0fdf4 !important;
+    border-right: 1px solid #bbf7d0 !important;
+}
+[data-testid="stSidebar"] * { font-family: 'Inter', sans-serif !important; }
+[data-testid="stSidebarNav"] a span,
+[data-testid="stSidebarNav"] a p,
+[data-testid="stSidebarNavLinkText"] {
+    text-transform: capitalize !important;
+    font-weight: 600 !important;
+    font-size: 0.88rem !important;
+    color: #14532d !important;
+}
+[data-testid="stSidebarNavLink"]:hover,
+[data-testid="stSidebarNavLink"][aria-selected="true"] {
+    background: #dcfce7 !important;
+}
+
+/* ── Typography ── */
+h1 {
+    color: #111827 !important;
+    font-size: 2.2rem !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.5px !important;
+    line-height: 1.2 !important;
+}
+h2, h3 { color: #1f2937 !important; font-weight: 700 !important; font-size: 1.1rem !important; }
+p { color: #374151 !important; font-size: 0.97rem !important; line-height: 1.7 !important; }
+strong { color: #111827 !important; font-weight: 700 !important; }
+
+[data-testid="stCaptionContainer"] p {
+    color: #6b7280 !important;
+    font-size: 0.8rem !important;
+}
+
+hr { border-color: #e5e7eb !important; margin: 18px 0 !important; }
+
+/* ── Buttons — outline style ── */
+.stButton > button {
+    background: #ffffff !important;
+    color: #16a34a !important;
+    border: 2.5px solid #16a34a !important;
+    border-radius: 10px !important;
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 700 !important;
+    font-size: 1rem !important;
+    padding: 12px 24px !important;
+    transition: background 0.15s, color 0.15s !important;
+}
+.stButton > button:hover {
+    background: #16a34a !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 14px rgba(22,163,74,0.25) !important;
+}
+
+/* ── File uploader ── */
+[data-testid="stFileUploader"] {
+    background: #f9fafb !important;
+    border: 1.5px dashed #d1d5db !important;
+    border-radius: 12px !important;
+    padding: 6px 14px !important;
+}
+[data-testid="stFileUploader"]:hover {
+    border-color: #16a34a !important;
+}
+section[data-testid="stFileUploaderDropzone"] {
+    background: #f9fafb !important;
+    border: none !important;
+    border-radius: 8px !important;
+}
+[data-testid="stFileUploaderDropzoneInstructions"] span,
+[data-testid="stFileUploaderDropzoneInstructions"] small {
+    color: #6b7280 !important;
+    font-family: 'Inter', sans-serif !important;
+}
+[data-testid="stFileUploader"] button {
+    background: #16a34a !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 7px !important;
+    font-weight: 600 !important;
+}
+[data-testid="stFileUploader"] button:hover { background: #15803d !important; }
+
+/* ── Alert ── */
+[data-testid="stAlert"] {
+    border-radius: 9px !important;
+    font-weight: 600 !important;
+    font-size: 0.92rem !important;
+}
+
+/* ── Images ── */
+[data-testid="stImage"] img {
+    border-radius: 10px !important;
+    border: 1px solid #e5e7eb !important;
+}
+
+/* ── Progress bar ── */
+[role="progressbar"] > div { background: #16a34a !important; }
+.stProgress > div > div { background: #f3f4f6 !important; }
+.stProgress > div > div > div { background: #16a34a !important; }
+
+/* ── Spinner ── */
+[data-testid="stSpinner"] p { color: #16a34a !important; }
+
+/* ── Video ── */
+video { border-radius: 10px !important; border: 1px solid #e5e7eb !important; }
+
+/* ── Markdown text inside columns ── */
+[data-testid="stMarkdownContainer"] p { color: #374151 !important; }
+[data-testid="stMarkdownContainer"] strong { color: #111827 !important; }
